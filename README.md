@@ -1,9 +1,90 @@
 <div align="center">
     <p align="center">
         <a href="https://github.com/cybersecurity-dev/awesome-android-system-programming">
-          <img width="35%" src="https://github.com/cybersecurity-dev/cybersecurity-dev/blob/main/assets/Android.svg" />
+          <img width="25%" src="https://github.com/cybersecurity-dev/cybersecurity-dev/blob/main/assets/Android.svg" />
         </a>
     </p>
+
+```mermaid
+timeline
+    title Evolution of Android API Levels
+
+    2008 : Android 1.0
+         : API 1
+         : First release
+
+    2009 : Cupcake and Donut
+         : APIs 3-4
+         : Widgets and screen-density support
+
+    2009-2010 : Eclair, Froyo and Gingerbread
+              : APIs 5-10
+              : Performance, NFC and mobile-platform growth
+
+    2011 : Honeycomb
+         : APIs 11-13
+         : Tablet support
+
+    2011 : Ice Cream Sandwich
+         : APIs 14-15
+         : Unified phone and tablet platform
+
+    2012-2013 : Jelly Bean
+              : APIs 16-18
+              : Performance and notification improvements
+
+    2013-2014 : KitKat
+              : APIs 19-20
+              : Low-memory devices and wearables
+
+    2014-2015 : Lollipop
+              : APIs 21-22
+              : Material Design and ART
+
+    2015 : Marshmallow
+         : API 23
+         : Runtime permissions
+
+    2016 : Nougat
+         : APIs 24-25
+         : Multi-window and Vulkan
+
+    2017 : Oreo
+         : APIs 26-27
+         : Notification channels and background limits
+
+    2018 : Pie
+         : API 28
+         : Adaptive Battery
+
+    2019 : Android 10
+         : API 29
+         : Dark theme and gesture navigation
+
+    2020 : Android 11
+         : API 30
+         : One-time permissions
+
+    2021-2022 : Android 12 and 12L
+              : APIs 31-32
+              : Material You and large-screen support
+
+    2022 : Android 13
+         : API 33
+         : Photo Picker and notification permission
+
+    2023 : Android 14
+         : API 34
+         : Ultra HDR and Credential Manager
+
+    2024 : Android 15
+         : API 35
+         : Private Space and edge-to-edge changes
+
+    2025 : Android 16
+         : API 36
+         : Adaptive layouts and improved large-screen support
+```
 
 # **`Android API`** Documentation
 </div>
@@ -27,7 +108,6 @@
 - [Contributors](#contributors)
 
 
-
 | Framework Category         | Description                                                                                                                                                                                                                            | Key Classes/Packages                                                                                                                                                                                                                                                                                                                         |
 | :------------------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | **Activity & Fragment** | Fundamental building blocks for user interfaces. Activities represent a single screen with a user interface, while Fragments represent reusable portions of an Activity's UI.                                                        | `android.app.Activity`, `androidx.fragment.app.Fragment`, `android.content.Intent`, `android.os.Bundle`, `androidx.appcompat.app.AppCompatActivity`                                                                                                                                                                                           |
@@ -46,7 +126,7 @@
 | **Testing** | Framework and APIs to facilitate various types of application testing (unit, integration, UI).                                                                                                                                      | `junit.*`, `androidx.test.*` (AndroidJUnit4, ActivityScenario, Espresso, UI Automator), `org.mockito.*`                                                                                                                                                                                                                                       |
 
 
-### My Other Awesome Lists
+### My Awesome Lists
 You can access the my other awesome lists [here](https://cyberthreatdefence.com/my_awesome_lists)
 
 ### Contributing
