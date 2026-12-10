@@ -102,6 +102,46 @@ timeline
     <img src="https://github.com/cybersecurity-dev/cybersecurity-dev/blob/main/assets/bar.gif">
 </p>
 
+```mermaid
+flowchart LR
+    EARLY["Early Android<br/>2008-2010<br/><br/>APIs 1-10<br/>Android 1.0-2.3"]
+
+    TABLET["Tablet and Unified UI<br/>2011<br/><br/>APIs 11-15<br/>Honeycomb and ICS"]
+
+    JELLY["Platform Refinement<br/>2012-2014<br/><br/>APIs 16-20<br/>Jelly Bean and KitKat"]
+
+    MATERIAL["Material and Runtime Model<br/>2014-2015<br/><br/>APIs 21-23<br/>Lollipop and Marshmallow"]
+
+    MODERN["Modern App Platform<br/>2016-2018<br/><br/>APIs 24-28<br/>Nougat, Oreo and Pie"]
+
+    PRIVACY["Privacy and New Form Factors<br/>2019-2020<br/><br/>APIs 29-30<br/>Android 10 and 11"]
+
+    LARGE["Material You and Large Screens<br/>2021-2022<br/><br/>APIs 31-33<br/>Android 12, 12L and 13"]
+
+    CURRENT["Current Android<br/>2023-2025<br/><br/>APIs 34-36<br/>Android 14, 15 and 16"]
+
+    EARLY --> TABLET --> JELLY --> MATERIAL
+    MATERIAL --> MODERN --> PRIVACY --> LARGE --> CURRENT
+
+    classDef early fill:#ECEFF1,color:#263238,stroke:#607D8B,stroke-width:2px
+    classDef tablet fill:#E3F2FD,color:#0D47A1,stroke:#1976D2,stroke-width:2px
+    classDef refinement fill:#E8F5E9,color:#1B5E20,stroke:#43A047,stroke-width:2px
+    classDef material fill:#FFF3E0,color:#E65100,stroke:#FB8C00,stroke-width:2px
+    classDef modern fill:#F3E5F5,color:#4A148C,stroke:#8E24AA,stroke-width:2px
+    classDef privacy fill:#FCE4EC,color:#880E4F,stroke:#D81B60,stroke-width:2px
+    classDef large fill:#FFFDE7,color:#5D4037,stroke:#FBC02D,stroke-width:2px
+    classDef current fill:#E0F2F1,color:#004D40,stroke:#00897B,stroke-width:3px
+
+    class EARLY early
+    class TABLET tablet
+    class JELLY refinement
+    class MATERIAL material
+    class MODERN modern
+    class PRIVACY privacy
+    class LARGE large
+    class CURRENT current
+```
+
 ## 📖 Contents
 - [My Awesome Lists](#my-awesome-lists)
 - [Contributing](#contributing)
